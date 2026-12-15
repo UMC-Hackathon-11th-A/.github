@@ -1,62 +1,37 @@
 [
   {
-    "name": "⚙ Setting",
-    "color": "e3dede",
-    "description": "개발 환경 설정"
+    "name": "feat",
+    "color": "1D76DB",
+    "description": "새로운 기능 추가"
   },
   {
-    "name": "✨ Feature",
-    "color": "a2eeef",
-    "description": "기능 개발"
-  },
-  {
-    "name": "🌏 Deploy",
-    "color": "C2E0C6",
-    "description": "배포"
-  },
-  {
-    "name": "🎨 Html&css",
-    "color": "FEF2C0",
-    "description": "마크업과 스타일"
-  },
-  {
-    "name": "🐞 BugFix",
-    "color": "d73a4a",
+    "name": "fix",
+    "color": "D93F0B",
     "description": "버그 수정"
   },
   {
-    "name": "💻 CrossBrowsing",
-    "color": "C5DEF5",
-    "description": "브라우저 호환성"
+    "name": "docs",
+    "color": "0E8A16",
+    "description": "문서 수정 (README, CONTRIBUTING 등)"
   },
   {
-    "name": "📃 Docs",
-    "color": "1D76DB",
-    "description": "문서 작성과 수정"
+    "name": "refactor",
+    "color": "A2EEEF",
+    "description": "동작은 그대로, 코드 구조 개선"
   },
   {
-    "name": "📬 API",
+    "name": "style",
     "color": "D4C5F9",
-    "description": "서버 연동"
+    "description": "포맷, 공백 등 스타일 변경"
   },
   {
-    "name": "🔨 Refactor",
-    "color": "f29a4e",
-    "description": "코드 리팩터링"
+    "name": "chore",
+    "color": "FBCA04",
+    "description": "파일 이동·이름 변경, 주석 추가 등 단순 작업"
   },
   {
-    "name": "🙋‍♂️ Question",
-    "color": "9ED447",
-    "description": "질문과 추가 정보 요청"
-  },
-  {
-    "name": "🥰 Accessibility",
-    "color": "facfcf",
-    "description": "웹 접근성"
-  },
-  {
-    "name": "✅ Test",
-    "color": "ccffc4",
-    "description": "테스트"
+    "name": "build",
+    "color": "5319E7",
+    "description": "라이브러리 설치, 빌드 설정"
   }
 ]
