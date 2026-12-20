@@ -2,7 +2,8 @@
 
 버드나무는 일상 속 양자택일 고민을 재판으로 올리고, 서로 다른 선택에 담긴 이유를 나누는 토론 커뮤니티입니다. 가천대 UMC 11기 장기해커톤 A팀의 도파민 재판소 프로젝트로 만들었습니다.
 
-<!-- 대표 이미지를 이 위치에 추가합니다. -->
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/19035846-1c62-46f1-ae65-ca84250da10b" />
+
 
 **[서비스 이용하기](https://birdnamu.vercel.app/)** · [배포 API 문서](https://api.umc-dopamine-a.p-e.kr/swagger-ui/index.html) · [데이터베이스 설계](https://www.erdcloud.com/d/hNtFEFLEezb24um7D)
 
@@ -26,23 +27,15 @@
 
 ## 배포 구성도
 
-```mermaid
-flowchart TB
-    browser["사용자 브라우저"] -->|웹 화면 요청| web["Vercel · React 웹"]
-    browser -->|HTTPS API 요청| nginx
-    subgraph ec2["AWS EC2 · Docker Compose"]
-        nginx["Nginx"] --> server["Spring Boot API"]
-    end
-    server --> data[("AWS RDS · MySQL")]
-    actions["GitHub Actions"] -. 이미지 빌드·등록 .-> registry["GHCR"]
-    registry -. 이미지 내려받기 .-> server
-```
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/2bdbda7e-1003-451f-9f8e-316791a358cc" />
+
 
 브라우저는 Vercel에서 웹 화면을 받고, API는 EC2의 Nginx를 거쳐 Spring Boot로 요청합니다. 백엔드는 GitHub Actions에서 빌드한 Docker 이미지를 GHCR을 통해 배포합니다.
 
 ## 데이터베이스 설계
 
-<!-- ERD 이미지를 이 위치에 추가합니다. -->
+<img width="1780" height="742" alt="Copy of UMC 장기 해커톤 ERD" src="https://github.com/user-attachments/assets/635b75d4-bf41-48b1-9f50-4418f854c3ea" />
+
 
 [ERD Cloud에서 보기](https://www.erdcloud.com/d/hNtFEFLEezb24um7D)
 
