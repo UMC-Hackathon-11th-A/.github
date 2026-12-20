@@ -46,23 +46,19 @@
 <table>
   <tr>
     <td align="center">
-      <!-- PURPLE_GITHUB_ID를 실제 아이디로 바꾼 뒤 이 주석을 해제합니다.
-      <a href="https://github.com/PURPLE_GITHUB_ID">
-        <img src="https://avatars.githubusercontent.com/PURPLE_GITHUB_ID" width="72" height="72" alt="김시우" />
+      <a href="https://github.com/rlatldn3125-source">
+        <img src="https://avatars.githubusercontent.com/rlatldn3125-source" width="72" height="72" alt="김시우" />
       </a>
       <br />
-      -->
       <b>퍼플 · 김시우</b>
       <br />
       <sub>서비스 기획 · 기능 명세·정책<br />와이어프레임</sub>
     </td>
     <td align="center">
-      <!-- DORO_GITHUB_ID를 실제 아이디로 바꾼 뒤 이 주석을 해제합니다.
-      <a href="https://github.com/DORO_GITHUB_ID">
-        <img src="https://avatars.githubusercontent.com/DORO_GITHUB_ID" width="72" height="72" alt="천홍규" />
+      <a href="https://github.com/greatroad26-beep">
+        <img src="https://avatars.githubusercontent.com/greatroad26-beep" width="72" height="72" alt="천홍규" />
       </a>
       <br />
-      -->
       <b>도로 · 천홍규</b>
       <br />
       <sub>UI 디자인 · 공용 컴포넌트<br />반응형 디자인</sub>
